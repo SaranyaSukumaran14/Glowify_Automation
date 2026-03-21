@@ -2,8 +2,8 @@ class Config:
 
     BASE_URL = "https://glowify-cosmetics-site.onrender.com/"
 
-    USER_EMAIL = "saranya@gmail.com"
-    USER_PASSWORD = "saranya123"
+    USER_EMAIL = "advaiya123@gmail.com"
+    USER_PASSWORD = "advaiya123"
 
     FIRST_NAME = "Saranya"
     LAST_NAME = "S"
